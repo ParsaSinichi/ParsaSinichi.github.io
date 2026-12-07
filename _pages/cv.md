@@ -27,7 +27,7 @@ Previous Experience
 Research Interests
 ======
 
-Retinal image analysis, UWFA, retinal vascular leakage, and cerebral small vessel disease.
+Retinal image analysis, ultra-widefield imaging, foundation models, vision-language models, multimodal learning, diabetic retinal vascular disease, and cerebral small vessel disease.
 
 Publications
 ======
@@ -35,11 +35,3 @@ Publications
 <ul>{% for post in site.publications reversed %}
   {% include archive-single-cv.html %}
 {% endfor %}</ul>
-
-Teaching Assistant Experience
-======
-
-* Machine Learning — 2026
-* Signals and Systems — Spring 2024 and Fall 2023
-* Advanced Computer Programming — Fall 2021
-* Data Structures — Fall 2021
