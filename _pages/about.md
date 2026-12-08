@@ -12,17 +12,20 @@ redirect_from:
 <section class="about-section" markdown="1">
 ## About Me
 
-I'm a PhD student in Precision Medicine at the [University of Edinburgh](https://www.ed.ac.uk/){: target="_blank" rel="noopener noreferrer"}. My research focuses on retinal image analysis, particularly ultra-widefield images, to study retinal vascular changes in diabetes and their relationship with cerebral small vessel disease.
+I am a PhD student in Precision Medicine at the University of Edinburgh, funded by the MRC and in collaboration with Optos. My research focuses on retinal image analysis, particularly ultra-widefield retinal imaging, to investigate retinal vascular changes and their relationship with cerebral small vessel disease.
+
+My background is in computer engineering and artificial intelligence, with most of my research experience in medical image analysis and computer vision.
+
+Before joining Edinburgh, I spent two years as an AI R&D Engineer at C1Tech, working on speech recognition, large language models, and conversational AI.
 </section>
 
 <section class="about-section about-research" markdown="1">
 ## Research Interests
 
-- Retinal image analysis and ultra-widefield imaging
-- Foundation models
-- Vision-language models
-- Multimodal learning
-- Diabetic retinal vascular disease and cerebral small vessel disease
+- Computer vision and medical image analysis
+- Retinal image analysis 
+- Foundation models and vision-language models
+
 </section>
 
 <section class="about-section" markdown="1">
